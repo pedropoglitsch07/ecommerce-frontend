@@ -1,59 +1,81 @@
-# EcommerceFrontend
+# E-commerce - Frontend
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 20.3.5.
+Interface de usuário para o e-commerce desenvolvida com Angular.
 
-## Development server
+## Características
 
-To start a local development server, run:
+- Catálogo de produtos dinâmico
+- Carrinho de compras com persistência
+- Checkout com formulário de validação
+- Design responsivo e profissional
+- Integração com API REST
 
+## Tecnologias
+
+- Angular 17+
+- TypeScript
+- RxJS
+- CSS3
+
+## Como Rodar Localmente
+
+### Pré-requisitos
+- Node.js instalado
+- Angular CLI instalado
+
+### Instalação
+
+1. Clone o repositório
+```bash
+git clone seu-repo-url
+cd ecommerce-frontend
+```
+
+2. Instale as dependências
+```bash
+npm install
+```
+
+3. Inicie o servidor de desenvolvimento
 ```bash
 ng serve
 ```
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+Acesse `http://localhost:4200` no navegador.
 
-## Code scaffolding
-
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
-
-```bash
-ng generate component component-name
+## Estrutura do Projeto
+```
+ecommerce-frontend/
+├── src/
+│   ├── app/
+│   │   ├── components/
+│   │   │   ├── product-list/
+│   │   │   ├── cart/
+│   │   │   └── checkout/
+│   │   ├── services/
+│   │   │   ├── product.service.ts
+│   │   │   └── cart.service.ts
+│   │   └── app.routes.ts
+│   └── styles.css
+└── package.json
 ```
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+## Como Usar
 
+1. **Home** - Veja todos os produtos disponíveis
+2. **Adicionar ao Carrinho** - Clique no botão para adicionar produtos
+3. **Carrinho** - Veja os itens e ajuste quantidades
+4. **Checkout** - Preencha seus dados e finalize a compra
+
+## Build para Produção
 ```bash
-ng generate --help
+ng build --configuration production
 ```
 
-## Building
+## Autor
 
-To build the project run:
+Pedro - Desenvolvedor em formação
 
-```bash
-ng build
-```
+## Licença
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+MIT

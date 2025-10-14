@@ -1,17 +1,47 @@
-<div class="app-container">
+
+<div class="app-wrapper">
+  <!-- Header -->
   <header>
-    <h1>🛍️ Meu E-commerce</h1>
-    <nav>
-      <a routerLink="/">Home</a>
-      <a routerLink="/cart">Carrinho</a>
-    </nav>
+    <div class="container">
+      <h1>🛍️ E-commerce</h1>
+      <nav>
+        <a routerLink="/">Home</a>
+        <a routerLink="/cart">🛒 Carrinho</a>
+      </nav>
+    </div>
   </header>
 
+  <!-- Main Content -->
   <main>
     <router-outlet></router-outlet>
   </main>
 
+  <!-- Footer -->
   <footer>
-    <p>&copy; 2025 E-commerce. Todos os direitos reservados.</p>
+    <div class="container">
+      <div>
+        <h3>Sobre</h3>
+        <p>E-commerce moderno desenvolvido com Angular e Node.js para aprender desenvolvimento web.</p>
+      </div>
+      <div>
+        <h3>Links Úteis</h3>
+        <ul>
+          <li><a href="#">Política de Privacidade</a></li>
+          <li><a href="#">Termos de Serviço</a></li>
+          <li><a href="#">FAQ</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Contato</h3>
+        <ul>
+          <li><a href="#">Email: contato@ecommerce.com</a></li>
+          <li><a href="#">Telefone: (11) 98765-4321</a></li>
+          <li><a href="#">Instagram @ecommerce</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 E-commerce. Todos os direitos reservados.</p>
+    </div>
   </footer>
 </div>
