@@ -43,14 +43,13 @@ export class CartComponent implements OnInit {
     }
   }
 
-  goToCheckout() {
-    if (this.cartItems.length === 0) {
-      alert('Carrinho vazio!');
-      return;
-    }
-    alert('Checkout - em desenvolvimento!');
-    // Depois vamos implementar o checkout
+goToCheckout() {
+  if (this.cartItems.length === 0) {
+    alert('Carrinho vazio!');
+    return;
   }
+  this.router.navigate(['/checkout']);
+}
 
   goHome() {
     this.router.navigate(['/']);
