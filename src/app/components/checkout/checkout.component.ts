@@ -94,7 +94,7 @@ export class CheckoutComponent implements OnInit {
     };
 
     // Envia pro backend
-    this.http.post('http://localhost:5000/api/orders', orderData).subscribe({
+    this.http.post('https://ecommerce-backend-qiy0.onrender.com/api/orders', orderData).subscribe({
       next: (response: any) => {
         this.loading = false;
         this.successMessage = `Pedido criado com sucesso! ID: ${response.order._id}`;
